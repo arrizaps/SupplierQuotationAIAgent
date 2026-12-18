@@ -1,0 +1,4 @@
+component_id,component_name,supplier,material_cost,labor_cost,overhead_cost,quoted_price
+C001,Wiring Harness,Supplier A,65,35,20,120
+C002,Electronic Control Unit,Supplier A,110,25,30,165
+C003,Electrical Connector,Supplier B,12,8,5,28

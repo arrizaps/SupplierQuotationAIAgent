@@ -1,0 +1,4 @@
+component_id,reference_material,reference_labor,reference_overhead,reference_price
+C001,60,20,20,100
+C002,105,25,30,160
+C003,12,6,5,23
